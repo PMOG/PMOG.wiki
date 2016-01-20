@@ -1,0 +1,1 @@
+Polarization of a complex vector field might be very difficult to grasp. Hence we have developed visualization tools that aid in the understanding of polarization profiles. In order to achieve such visual representations, we have worked with the polarization ellipse model and Stokes parameters.
