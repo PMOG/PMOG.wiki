@@ -1,0 +1,1 @@
+The Light Spatial Modulator (LSM) allows the manipulation of the phase of a scalar field. The folder "Holography" contains routines that implement a simple method that generates the phase pattern required to produce a desired Gaussian Beam. 
